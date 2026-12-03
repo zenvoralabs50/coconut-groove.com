@@ -94,3 +94,4 @@ See `server/.env.example` for all variables:
 7. Add/edit a product in admin → verify it appears on the customer menu
 
 > Note: `server/src/smoke-test.js` uses `mongodb-memory-server` (dev dependency) for automated API verification. You can remove it and its dependency if not needed.# coconut-groove.com
+# Coconut-groove-webiste
